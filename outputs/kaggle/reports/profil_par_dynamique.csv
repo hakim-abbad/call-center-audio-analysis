@@ -1,0 +1,4 @@
+﻿dynamique,n_appels,speech_pct,agent_share_pct,overlap_pct,turns_per_min,max_silence_s,n_long_silences,client_mean_turn_s,client_energy_slope_db_min
+Longs silences / mise en attente,4,50.96,64.44,0.01,6.04,66.74,17.5,1.07,0.02
+"Échange rapide, client très présent",5,63.57,49.78,0.26,10.82,16.68,13.6,1.87,-0.35
+Échange équilibré,16,75.08,67.62,0.06,6.29,7.27,4.31,1.63,-0.11

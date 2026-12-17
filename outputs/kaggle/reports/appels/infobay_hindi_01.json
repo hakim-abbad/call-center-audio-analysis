@@ -1,0 +1,42 @@
+{
+ "kpis": {
+  "call": "infobay_hindi_01",
+  "mode": "stereo",
+  "duration_s": 788.93,
+  "speech_pct": 59.297,
+  "silence_pct": 40.703,
+  "agent_talk_pct": 20.699,
+  "client_talk_pct": 38.751,
+  "agent_share_pct": 34.817,
+  "overlap_pct": 0.153,
+  "n_interruptions": 1,
+  "n_turns": 159,
+  "turns_per_min": 12.092,
+  "agent_mean_turn_s": 1.585,
+  "client_mean_turn_s": 2.011,
+  "total_silence_s": 321.12,
+  "mean_silence_s": 1.417,
+  "max_silence_s": 33.4,
+  "n_long_silences": 15,
+  "agent_energy_db": -34.536,
+  "client_energy_db": -31.141,
+  "agent_energy_slope_db_min": -0.019,
+  "client_energy_slope_db_min": 0.118,
+  "client_energy_delta_db": 0.85
+ },
+ "prediction": {
+  "cluster": 2,
+  "dynamique": "Échange rapide, client très présent",
+  "confiance": 0.778,
+  "probas": {
+   "Échange équilibré": 0.102,
+   "Longs silences / mise en attente": 0.121,
+   "Échange rapide, client très présent": 0.778
+  }
+ },
+ "alertes": [
+  "15 silence(s) de plus de 3 s (le plus long : 33.4 s) : attente ou « dead air »",
+  "Le client parle beaucoup plus que l'agent (65 %)",
+  "Indicateur atypique « agent_share_pct » = 34.8 (z = -2.3 par rapport au corpus)"
+ ]
+}

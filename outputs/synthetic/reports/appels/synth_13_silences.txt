@@ -1,0 +1,25 @@
+==================================================================
+ ANALYSE DE L'APPEL : synth_13_silences   (stereo, 91 s)
+==================================================================
+ Dynamique reconnue   : Longs silences / mise en attente  (confiance 90 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  54.3 %
+   Silence            :  45.7 %   (41.5 s)
+   Agent              :  29.6 % de l'appel
+   Client             :  24.7 % de l'appel
+   Part de l'agent    :  54.5 % du temps de parole
+   Chevauchements     :   0.0 %   (0 interruptions)
+ SILENCES
+   Durée moyenne      : 2.91 s
+   Plus long silence  : 7.87 s
+   Silences > 3 s     : 5
+ DYNAMIQUE
+   Tours de parole    : 15  (9.9 / min)
+   Tour moyen agent   : 3.4 s   | client : 3.2 s
+   Pente énergie client : +0.22 dB/min (fin - début : +0.7 dB)
+------------------------------------------------------------------
+ ALERTES
+   ! 5 silence(s) de plus de 3 s (le plus long : 7.9 s) : attente ou « dead air »
+   ! Appel peu actif : seulement 54 % de parole
+==================================================================

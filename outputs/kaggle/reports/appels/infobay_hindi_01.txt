@@ -1,0 +1,26 @@
+==================================================================
+ ANALYSE DE L'APPEL : infobay_hindi_01   (stereo, 789 s)
+==================================================================
+ Dynamique reconnue   : Échange rapide, client très présent  (confiance 78 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  59.3 %
+   Silence            :  40.7 %   (321.1 s)
+   Agent              :  20.7 % de l'appel
+   Client             :  38.8 % de l'appel
+   Part de l'agent    :  34.8 % du temps de parole
+   Chevauchements     :   0.2 %   (1 interruptions)
+ SILENCES
+   Durée moyenne      : 1.42 s
+   Plus long silence  : 33.40 s
+   Silences > 3 s     : 15
+ DYNAMIQUE
+   Tours de parole    : 159  (12.1 / min)
+   Tour moyen agent   : 1.6 s   | client : 2.0 s
+   Pente énergie client : +0.12 dB/min (fin - début : +0.8 dB)
+------------------------------------------------------------------
+ ALERTES
+   ! 15 silence(s) de plus de 3 s (le plus long : 33.4 s) : attente ou « dead air »
+   ! Le client parle beaucoup plus que l'agent (65 %)
+   ! Indicateur atypique « agent_share_pct » = 34.8 (z = -2.3 par rapport au corpus)
+==================================================================

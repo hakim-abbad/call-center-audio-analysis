@@ -1,0 +1,24 @@
+==================================================================
+ ANALYSE DE L'APPEL : synth_19_monologue_agent   (stereo, 106 s)
+==================================================================
+ Dynamique reconnue   : Agent dominant (monologue)  (confiance 88 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  89.3 %
+   Silence            :  10.7 %   (11.3 s)
+   Agent              :  80.1 % de l'appel
+   Client             :   9.3 % de l'appel
+   Part de l'agent    :  89.6 % du temps de parole
+   Chevauchements     :   0.0 %   (0 interruptions)
+ SILENCES
+   Durée moyenne      : 0.65 s
+   Plus long silence  : 1.05 s
+   Silences > 3 s     : 0
+ DYNAMIQUE
+   Tours de parole    : 17  (9.6 / min)
+   Tour moyen agent   : 9.4 s   | client : 1.2 s
+   Pente énergie client : -0.54 dB/min (fin - début : -0.8 dB)
+------------------------------------------------------------------
+ ALERTES
+   ! L'agent monopolise la parole (90 % du temps de parole)
+==================================================================

@@ -1,0 +1,39 @@
+{
+ "kpis": {
+  "call": "synth_01_normal",
+  "mode": "stereo",
+  "duration_s": 97.51,
+  "speech_pct": 79.489,
+  "silence_pct": 20.511,
+  "agent_talk_pct": 43.913,
+  "client_talk_pct": 35.576,
+  "agent_share_pct": 55.244,
+  "overlap_pct": 0.0,
+  "n_interruptions": 0,
+  "n_turns": 24,
+  "turns_per_min": 14.768,
+  "agent_mean_turn_s": 3.568,
+  "client_mean_turn_s": 2.891,
+  "total_silence_s": 20.0,
+  "mean_silence_s": 0.802,
+  "max_silence_s": 1.23,
+  "n_long_silences": 0,
+  "agent_energy_db": -24.482,
+  "client_energy_db": -21.992,
+  "agent_energy_slope_db_min": -1.821,
+  "client_energy_slope_db_min": 0.574,
+  "client_energy_delta_db": 1.282
+ },
+ "prediction": {
+  "cluster": 3,
+  "dynamique": "Échange équilibré",
+  "confiance": 0.866,
+  "probas": {
+   "Agent dominant (monologue)": 0.052,
+   "Tension / escalade client": 0.045,
+   "Longs silences / mise en attente": 0.038,
+   "Échange équilibré": 0.866
+  }
+ },
+ "alertes": []
+}

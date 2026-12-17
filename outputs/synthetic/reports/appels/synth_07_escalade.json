@@ -1,0 +1,42 @@
+{
+ "kpis": {
+  "call": "synth_07_escalade",
+  "mode": "stereo",
+  "duration_s": 72.18,
+  "speech_pct": 89.471,
+  "silence_pct": 10.529,
+  "agent_talk_pct": 29.884,
+  "client_talk_pct": 61.624,
+  "agent_share_pct": 32.657,
+  "overlap_pct": 2.037,
+  "n_interruptions": 2,
+  "n_turns": 16,
+  "turns_per_min": 13.3,
+  "agent_mean_turn_s": 2.696,
+  "client_mean_turn_s": 5.56,
+  "total_silence_s": 7.6,
+  "mean_silence_s": 0.516,
+  "max_silence_s": 0.8,
+  "n_long_silences": 0,
+  "agent_energy_db": -27.304,
+  "client_energy_db": -23.794,
+  "agent_energy_slope_db_min": -0.989,
+  "client_energy_slope_db_min": 6.408,
+  "client_energy_delta_db": 5.816
+ },
+ "prediction": {
+  "cluster": 1,
+  "dynamique": "Tension / escalade client",
+  "confiance": 0.876,
+  "probas": {
+   "Agent dominant (monologue)": 0.011,
+   "Tension / escalade client": 0.876,
+   "Longs silences / mise en attente": 0.02,
+   "Échange équilibré": 0.094
+  }
+ },
+ "alertes": [
+  "Le client parle beaucoup plus que l'agent (67 %)",
+  "Montée de l'énergie vocale du client (+5.8 dB entre le début et la fin) : possible mécontentement"
+ ]
+}

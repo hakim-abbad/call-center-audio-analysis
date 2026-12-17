@@ -1,0 +1,24 @@
+==================================================================
+ ANALYSE DE L'APPEL : synth_25_attente_musicale   (stereo, 76 s)
+==================================================================
+ Dynamique reconnue   : Longs silences / mise en attente  (confiance 85 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  56.6 %
+   Silence            :  43.4 %   (33.2 s)
+   Agent              :  30.1 % de l'appel
+   Client             :  26.5 % de l'appel
+   Part de l'agent    :  53.2 % du temps de parole
+   Chevauchements     :   0.0 %   (0 interruptions)
+ SILENCES
+   Durée moyenne      : 2.69 s
+   Plus long silence  : 11.63 s
+   Silences > 3 s     : 2
+ DYNAMIQUE
+   Tours de parole    : 13  (10.2 / min)
+   Tour moyen agent   : 3.3 s   | client : 3.4 s
+   Pente énergie client : +2.80 dB/min (fin - début : +2.9 dB)
+------------------------------------------------------------------
+ ALERTES
+   ! 2 silence(s) de plus de 3 s (le plus long : 11.6 s) : attente ou « dead air »
+==================================================================

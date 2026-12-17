@@ -1,0 +1,145 @@
+==================================================================
+ ANALYSE DE L'APPEL : synth_01_normal   (stereo, 98 s)
+==================================================================
+ Dynamique reconnue   : Échange équilibré  (confiance 87 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  79.5 %
+   Silence            :  20.5 %   (20.0 s)
+   Agent              :  43.9 % de l'appel
+   Client             :  35.6 % de l'appel
+   Part de l'agent    :  55.2 % du temps de parole
+   Chevauchements     :   0.0 %   (0 interruptions)
+ SILENCES
+   Durée moyenne      : 0.80 s
+   Plus long silence  : 1.23 s
+   Silences > 3 s     : 0
+ DYNAMIQUE
+   Tours de parole    : 24  (14.8 / min)
+   Tour moyen agent   : 3.6 s   | client : 2.9 s
+   Pente énergie client : +0.57 dB/min (fin - début : +1.3 dB)
+------------------------------------------------------------------
+ ALERTES : aucune
+==================================================================
+==================================================================
+ ANALYSE DE L'APPEL : synth_07_escalade   (stereo, 72 s)
+==================================================================
+ Dynamique reconnue   : Tension / escalade client  (confiance 88 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  89.5 %
+   Silence            :  10.5 %   (7.6 s)
+   Agent              :  29.9 % de l'appel
+   Client             :  61.6 % de l'appel
+   Part de l'agent    :  32.7 % du temps de parole
+   Chevauchements     :   2.0 %   (2 interruptions)
+ SILENCES
+   Durée moyenne      : 0.52 s
+   Plus long silence  : 0.80 s
+   Silences > 3 s     : 0
+ DYNAMIQUE
+   Tours de parole    : 16  (13.3 / min)
+   Tour moyen agent   : 2.7 s   | client : 5.6 s
+   Pente énergie client : +6.41 dB/min (fin - début : +5.8 dB)
+------------------------------------------------------------------
+ ALERTES
+   ! Le client parle beaucoup plus que l'agent (67 %)
+   ! Montée de l'énergie vocale du client (+5.8 dB entre le début et la fin) : possible mécontentement
+==================================================================
+==================================================================
+ ANALYSE DE L'APPEL : synth_13_silences   (stereo, 91 s)
+==================================================================
+ Dynamique reconnue   : Longs silences / mise en attente  (confiance 90 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  54.3 %
+   Silence            :  45.7 %   (41.5 s)
+   Agent              :  29.6 % de l'appel
+   Client             :  24.7 % de l'appel
+   Part de l'agent    :  54.5 % du temps de parole
+   Chevauchements     :   0.0 %   (0 interruptions)
+ SILENCES
+   Durée moyenne      : 2.91 s
+   Plus long silence  : 7.87 s
+   Silences > 3 s     : 5
+ DYNAMIQUE
+   Tours de parole    : 15  (9.9 / min)
+   Tour moyen agent   : 3.4 s   | client : 3.2 s
+   Pente énergie client : +0.22 dB/min (fin - début : +0.7 dB)
+------------------------------------------------------------------
+ ALERTES
+   ! 5 silence(s) de plus de 3 s (le plus long : 7.9 s) : attente ou « dead air »
+   ! Appel peu actif : seulement 54 % de parole
+==================================================================
+==================================================================
+ ANALYSE DE L'APPEL : synth_19_monologue_agent   (stereo, 106 s)
+==================================================================
+ Dynamique reconnue   : Agent dominant (monologue)  (confiance 88 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  89.3 %
+   Silence            :  10.7 %   (11.3 s)
+   Agent              :  80.1 % de l'appel
+   Client             :   9.3 % de l'appel
+   Part de l'agent    :  89.6 % du temps de parole
+   Chevauchements     :   0.0 %   (0 interruptions)
+ SILENCES
+   Durée moyenne      : 0.65 s
+   Plus long silence  : 1.05 s
+   Silences > 3 s     : 0
+ DYNAMIQUE
+   Tours de parole    : 17  (9.6 / min)
+   Tour moyen agent   : 9.4 s   | client : 1.2 s
+   Pente énergie client : -0.54 dB/min (fin - début : -0.8 dB)
+------------------------------------------------------------------
+ ALERTES
+   ! L'agent monopolise la parole (90 % du temps de parole)
+==================================================================
+==================================================================
+ ANALYSE DE L'APPEL : synth_25_attente_musicale   (stereo, 76 s)
+==================================================================
+ Dynamique reconnue   : Longs silences / mise en attente  (confiance 85 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  56.6 %
+   Silence            :  43.4 %   (33.2 s)
+   Agent              :  30.1 % de l'appel
+   Client             :  26.5 % de l'appel
+   Part de l'agent    :  53.2 % du temps de parole
+   Chevauchements     :   0.0 %   (0 interruptions)
+ SILENCES
+   Durée moyenne      : 2.69 s
+   Plus long silence  : 11.63 s
+   Silences > 3 s     : 2
+ DYNAMIQUE
+   Tours de parole    : 13  (10.2 / min)
+   Tour moyen agent   : 3.3 s   | client : 3.4 s
+   Pente énergie client : +2.80 dB/min (fin - début : +2.9 dB)
+------------------------------------------------------------------
+ ALERTES
+   ! 2 silence(s) de plus de 3 s (le plus long : 11.6 s) : attente ou « dead air »
+==================================================================
+==================================================================
+ ANALYSE DE L'APPEL : synth_mono_01_normal   (mono, 90 s)
+==================================================================
+ Dynamique reconnue   : Échange équilibré  (confiance 84 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  81.6 %
+   Silence            :  18.4 %   (16.6 s)
+   Agent              :  47.4 % de l'appel
+   Client             :  34.2 % de l'appel
+   Part de l'agent    :  58.1 % du temps de parole
+   Chevauchements     :   0.0 %   (0 interruptions)
+ SILENCES
+   Durée moyenne      : 0.79 s
+   Plus long silence  : 1.27 s
+   Silences > 3 s     : 0
+ DYNAMIQUE
+   Tours de parole    : 20  (13.3 / min)
+   Tour moyen agent   : 4.3 s   | client : 3.1 s
+   Pente énergie client : +0.14 dB/min (fin - début : +0.2 dB)
+------------------------------------------------------------------
+ ALERTES : aucune
+==================================================================
+Rapports : /sessions/rcw-01tjnhlrvgas4m9vhsmmax2p/mnt/vision artificielle/outputs/synthetic/reports/appels  |  Figures : /sessions/rcw-01tjnhlrvgas4m9vhsmmax2p/mnt/vision artificielle/outputs/synthetic/figures/appels

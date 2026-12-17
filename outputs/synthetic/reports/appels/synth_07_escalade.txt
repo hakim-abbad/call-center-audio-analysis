@@ -1,0 +1,25 @@
+==================================================================
+ ANALYSE DE L'APPEL : synth_07_escalade   (stereo, 72 s)
+==================================================================
+ Dynamique reconnue   : Tension / escalade client  (confiance 88 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  89.5 %
+   Silence            :  10.5 %   (7.6 s)
+   Agent              :  29.9 % de l'appel
+   Client             :  61.6 % de l'appel
+   Part de l'agent    :  32.7 % du temps de parole
+   Chevauchements     :   2.0 %   (2 interruptions)
+ SILENCES
+   Durée moyenne      : 0.52 s
+   Plus long silence  : 0.80 s
+   Silences > 3 s     : 0
+ DYNAMIQUE
+   Tours de parole    : 16  (13.3 / min)
+   Tour moyen agent   : 2.7 s   | client : 5.6 s
+   Pente énergie client : +6.41 dB/min (fin - début : +5.8 dB)
+------------------------------------------------------------------
+ ALERTES
+   ! Le client parle beaucoup plus que l'agent (67 %)
+   ! Montée de l'énergie vocale du client (+5.8 dB entre le début et la fin) : possible mécontentement
+==================================================================

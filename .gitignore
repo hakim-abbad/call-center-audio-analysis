@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Données audio (1,5 Go) : à télécharger depuis Kaggle, voir README
+data/raw/
+data/processed/
+
+# Sorties intermédiaires
+outputs/*/cache/
+outputs/_ancien_16kHz/

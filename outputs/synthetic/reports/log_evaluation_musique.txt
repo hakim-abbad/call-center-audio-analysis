@@ -1,0 +1,18 @@
+[Évaluation] Filtres anti-musique / anti-bruit sur les appels « attente musicale »...
+                     call filtres  f1_agent  f1_client  parole_mesuree_pct  parole_reelle_pct  plus_long_silence_s  plus_longue_attente_reelle_s
+synth_25_attente_musicale    sans     0.682      0.964              84.640             57.111                 1.23                        10.651
+synth_25_attente_musicale    avec     0.988      0.996              56.562             57.111                11.63                        10.651
+synth_26_attente_musicale    sans     0.715      0.948              85.434             60.396                 1.12                        11.068
+synth_26_attente_musicale    avec     0.996      0.992              60.050             60.396                11.86                        11.068
+synth_27_attente_musicale    sans     0.841      0.985              86.191             71.828                 1.15                        11.615
+synth_27_attente_musicale    avec     0.995      0.989              71.391             71.828                12.41                        11.615
+synth_28_attente_musicale    sans     0.700      0.975              87.081             61.672                 0.97                        10.625
+synth_28_attente_musicale    avec     0.995      0.994              61.558             61.672                11.41                        10.625
+synth_29_attente_musicale    sans     0.996      0.982              80.496             80.421                 1.14                         0.000
+synth_29_attente_musicale    avec     0.997      0.995              80.440             80.421                 1.14                         0.000
+synth_30_attente_musicale    sans     0.722      0.967              87.736             61.906                 1.15                        11.640
+synth_30_attente_musicale    avec     0.995      0.994              61.803             61.906                12.48                        11.640
+         f1_agent  f1_client  parole_mesuree_pct  parole_reelle_pct  plus_long_silence_s  plus_longue_attente_reelle_s
+filtres                                                                                                               
+avec        0.994      0.993              65.301             65.556               10.155                         9.266
+sans        0.776      0.970              85.263             65.556                1.127                         9.266

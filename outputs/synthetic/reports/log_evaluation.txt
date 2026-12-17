@@ -1,0 +1,14 @@
+[Évaluation] VAD trame par trame vs vérité terrain (appels synthétiques)...
+               vad_precision  vad_recall  vad_f1  baseline_precision  baseline_recall  baseline_f1
+mode   canal                                                                                      
+mono   mix             0.993       0.992   0.992               0.993            0.846        0.914
+stereo agent           0.996       0.995   0.995               0.769            0.865        0.802
+       client          0.994       0.992   0.993               0.914            0.863        0.879
+  Diarisation mono : 99.6 % de trames bien attribuées
+[Évaluation] Groupes vs scénarios réels : indice de Rand ajusté = 0.909
+dynamique        Agent dominant (monologue)  Longs silences / mise en attente  Tension / escalade client  Échange équilibré
+scénario réel                                                                                                              
+escalade                                  0                                 0                          7                  0
+monologue_agent                           7                                 0                          0                  0
+normal                                    0                                 0                          0                  7
+silences                                  0                                12                          0                  1

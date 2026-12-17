@@ -1,0 +1,40 @@
+{
+ "kpis": {
+  "call": "infobay_english_02",
+  "mode": "stereo",
+  "duration_s": 1153.09,
+  "speech_pct": 72.382,
+  "silence_pct": 27.618,
+  "agent_talk_pct": 41.044,
+  "client_talk_pct": 38.686,
+  "agent_share_pct": 51.478,
+  "overlap_pct": 7.348,
+  "n_interruptions": 54,
+  "n_turns": 91,
+  "turns_per_min": 4.735,
+  "agent_mean_turn_s": 3.944,
+  "client_mean_turn_s": 2.492,
+  "total_silence_s": 318.46,
+  "mean_silence_s": 1.363,
+  "max_silence_s": 18.4,
+  "n_long_silences": 21,
+  "agent_energy_db": -36.865,
+  "client_energy_db": -34.257,
+  "agent_energy_slope_db_min": 0.317,
+  "client_energy_slope_db_min": -0.121,
+  "client_energy_delta_db": -1.822
+ },
+ "prediction": {
+  "cluster": 1,
+  "dynamique": "Échange équilibré",
+  "confiance": 0.739,
+  "probas": {
+   "Longs silences / mise en attente": 0.261,
+   "Échange équilibré": 0.739
+  }
+ },
+ "alertes": [
+  "21 silence(s) de plus de 3 s (le plus long : 18.4 s) : attente ou « dead air »",
+  "Nombreuses interruptions : 54 chevauchements (7.3 % de l'appel)"
+ ]
+}

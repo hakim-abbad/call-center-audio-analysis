@@ -1,0 +1,44 @@
+[Étapes 1-2] Prétraitement + extraction sur 34 appels  (sorties : /sessions/rcw-01tjnhlrvgas4m9vhsmmax2p/mnt/vision artificielle/outputs/synthetic)
+    1/34  synth_01_normal.wav                      stereo        97.5 s
+    2/34  synth_02_normal.wav                      stereo        85.9 s
+    3/34  synth_03_normal.wav                      stereo       105.5 s
+    4/34  synth_04_normal.wav                      stereo        72.9 s
+    5/34  synth_05_normal.wav                      stereo        60.4 s
+    6/34  synth_06_normal.wav                      stereo       114.4 s
+    7/34  synth_07_escalade.wav                    stereo        72.2 s
+    8/34  synth_08_escalade.wav                    stereo        77.9 s
+    9/34  synth_09_escalade.wav                    stereo        99.7 s
+   10/34  synth_10_escalade.wav                    stereo       115.0 s
+   11/34  synth_11_escalade.wav                    stereo        93.0 s
+   12/34  synth_12_escalade.wav                    stereo        77.2 s
+   13/34  synth_13_silences.wav                    stereo        90.8 s
+   14/34  synth_14_silences.wav                    stereo        65.3 s
+   15/34  synth_15_silences.wav                    stereo        63.4 s
+   16/34  synth_16_silences.wav                    stereo       119.0 s
+   17/34  synth_17_silences.wav                    stereo        82.5 s
+   18/34  synth_18_silences.wav                    stereo       112.5 s
+   19/34  synth_19_monologue_agent.wav             stereo       106.0 s
+   20/34  synth_20_monologue_agent.wav             stereo        62.1 s
+   21/34  synth_21_monologue_agent.wav             stereo        95.1 s
+   22/34  synth_22_monologue_agent.wav             stereo        91.8 s
+   23/34  synth_23_monologue_agent.wav             stereo        71.9 s
+   24/34  synth_24_monologue_agent.wav             stereo       118.9 s
+   25/34  synth_25_attente_musicale.wav            stereo        76.4 s
+   26/34  synth_26_attente_musicale.wav            stereo        72.3 s
+   27/34  synth_27_attente_musicale.wav            stereo        84.7 s
+   28/34  synth_28_attente_musicale.wav            stereo       105.1 s
+   29/34  synth_29_attente_musicale.wav            stereo       106.4 s
+   30/34  synth_30_attente_musicale.wav            stereo       117.3 s
+   31/34  synth_mono_01_normal.wav                 mono          90.0 s
+   32/34  synth_mono_02_escalade.wav               mono          90.0 s
+   33/34  synth_mono_03_silences.wav               mono          90.0 s
+   34/34  synth_mono_04_monologue_agent.wav        mono          90.0 s
+  -> 34 appels traités en 55.6 s
+[Étape 3] Agrégation statistique + modélisation des dynamiques...
+  silhouette par k : {2: 0.354, 3: 0.464, 4: 0.501, 5: 0.52}  ->  k retenu = 4
+dynamique
+Agent dominant (monologue)           7
+Longs silences / mise en attente    12
+Tension / escalade client            7
+Échange équilibré                    8
+  Fichiers : /sessions/rcw-01tjnhlrvgas4m9vhsmmax2p/mnt/vision artificielle/outputs/synthetic/reports/kpi_corpus.csv, /sessions/rcw-01tjnhlrvgas4m9vhsmmax2p/mnt/vision artificielle/outputs/synthetic/models/dynamics_model.joblib

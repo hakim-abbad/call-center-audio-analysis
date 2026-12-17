@@ -1,0 +1,103 @@
+==================================================================
+ ANALYSE DE L'APPEL : axon_EN_customer_support   (mono, 690 s)
+==================================================================
+ Dynamique reconnue   : Longs silences / mise en attente  (confiance 86 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  40.6 %
+   Silence            :  59.4 %   (409.5 s)
+   Agent              :  26.0 % de l'appel
+   Client             :  14.6 % de l'appel
+   Part de l'agent    :  64.0 % du temps de parole
+   Chevauchements     :   0.0 %   (0 interruptions)
+ SILENCES
+   Durée moyenne      : 2.59 s
+   Plus long silence  : 42.95 s
+   Silences > 3 s     : 28
+ DYNAMIQUE
+   Tours de parole    : 69  (6.0 / min)
+   Tour moyen agent   : 1.5 s   | client : 0.9 s
+   Pente énergie client : +0.10 dB/min (fin - début : -0.5 dB)
+------------------------------------------------------------------
+ ALERTES
+   ! 28 silence(s) de plus de 3 s (le plus long : 43.0 s) : attente ou « dead air »
+   ! Appel peu actif : seulement 41 % de parole
+   ! Indicateur atypique « speech_pct » = 40.6 (z = -2.5 par rapport au corpus)
+==================================================================
+==================================================================
+ ANALYSE DE L'APPEL : infobay_english_01   (stereo, 369 s)
+==================================================================
+ Dynamique reconnue   : Échange équilibré  (confiance 70 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  65.6 %
+   Silence            :  34.4 %   (127.0 s)
+   Agent              :  53.0 % de l'appel
+   Client             :  12.8 % de l'appel
+   Part de l'agent    :  80.5 % du temps de parole
+   Chevauchements     :   0.3 %   (2 interruptions)
+ SILENCES
+   Durée moyenne      : 1.35 s
+   Plus long silence  : 7.40 s
+   Silences > 3 s     : 5
+ DYNAMIQUE
+   Tours de parole    : 31  (5.0 / min)
+   Tour moyen agent   : 3.7 s   | client : 1.7 s
+   Pente énergie client : -0.40 dB/min (fin - début : +0.8 dB)
+------------------------------------------------------------------
+ ALERTES
+   ! 5 silence(s) de plus de 3 s (le plus long : 7.4 s) : attente ou « dead air »
+   ! L'agent monopolise la parole (81 % du temps de parole)
+==================================================================
+==================================================================
+ ANALYSE DE L'APPEL : infobay_hindi_01   (stereo, 789 s)
+==================================================================
+ Dynamique reconnue   : Échange rapide, client très présent  (confiance 78 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  59.3 %
+   Silence            :  40.7 %   (321.1 s)
+   Agent              :  20.7 % de l'appel
+   Client             :  38.8 % de l'appel
+   Part de l'agent    :  34.8 % du temps de parole
+   Chevauchements     :   0.2 %   (1 interruptions)
+ SILENCES
+   Durée moyenne      : 1.42 s
+   Plus long silence  : 33.40 s
+   Silences > 3 s     : 15
+ DYNAMIQUE
+   Tours de parole    : 159  (12.1 / min)
+   Tour moyen agent   : 1.6 s   | client : 2.0 s
+   Pente énergie client : +0.12 dB/min (fin - début : +0.8 dB)
+------------------------------------------------------------------
+ ALERTES
+   ! 15 silence(s) de plus de 3 s (le plus long : 33.4 s) : attente ou « dead air »
+   ! Le client parle beaucoup plus que l'agent (65 %)
+   ! Indicateur atypique « agent_share_pct » = 34.8 (z = -2.3 par rapport au corpus)
+==================================================================
+==================================================================
+ ANALYSE DE L'APPEL : infobay_espagnol_02   (stereo, 360 s)
+==================================================================
+ Dynamique reconnue   : Échange équilibré  (confiance 68 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  76.0 %
+   Silence            :  24.0 %   (86.3 s)
+   Agent              :  61.7 % de l'appel
+   Client             :  14.6 % de l'appel
+   Part de l'agent    :  80.8 % du temps de parole
+   Chevauchements     :   0.3 %   (1 interruptions)
+ SILENCES
+   Durée moyenne      : 1.09 s
+   Plus long silence  : 3.89 s
+   Silences > 3 s     : 3
+ DYNAMIQUE
+   Tours de parole    : 52  (8.7 / min)
+   Tour moyen agent   : 4.1 s   | client : 1.6 s
+   Pente énergie client : +0.97 dB/min (fin - début : +3.3 dB)
+------------------------------------------------------------------
+ ALERTES
+   ! 3 silence(s) de plus de 3 s (le plus long : 3.9 s) : attente ou « dead air »
+   ! L'agent monopolise la parole (81 % du temps de parole)
+==================================================================
+Rapports : /sessions/rcw-01tjnhlrvgas4m9vhsmmax2p/mnt/vision artificielle/outputs/kaggle/reports/appels  |  Figures : /sessions/rcw-01tjnhlrvgas4m9vhsmmax2p/mnt/vision artificielle/outputs/kaggle/figures/appels

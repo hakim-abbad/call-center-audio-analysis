@@ -1,0 +1,41 @@
+{
+ "kpis": {
+  "call": "infobay_english_01",
+  "mode": "stereo",
+  "duration_s": 368.79,
+  "speech_pct": 65.571,
+  "silence_pct": 34.429,
+  "agent_talk_pct": 53.027,
+  "client_talk_pct": 12.804,
+  "agent_share_pct": 80.55,
+  "overlap_pct": 0.26,
+  "n_interruptions": 2,
+  "n_turns": 31,
+  "turns_per_min": 5.044,
+  "agent_mean_turn_s": 3.69,
+  "client_mean_turn_s": 1.749,
+  "total_silence_s": 126.97,
+  "mean_silence_s": 1.353,
+  "max_silence_s": 7.4,
+  "n_long_silences": 5,
+  "agent_energy_db": -38.618,
+  "client_energy_db": -30.282,
+  "agent_energy_slope_db_min": -0.898,
+  "client_energy_slope_db_min": -0.398,
+  "client_energy_delta_db": 0.818
+ },
+ "prediction": {
+  "cluster": 0,
+  "dynamique": "Échange équilibré",
+  "confiance": 0.695,
+  "probas": {
+   "Échange équilibré": 0.695,
+   "Longs silences / mise en attente": 0.122,
+   "Échange rapide, client très présent": 0.183
+  }
+ },
+ "alertes": [
+  "5 silence(s) de plus de 3 s (le plus long : 7.4 s) : attente ou « dead air »",
+  "L'agent monopolise la parole (81 % du temps de parole)"
+ ]
+}

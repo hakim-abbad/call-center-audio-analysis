@@ -1,0 +1,25 @@
+==================================================================
+ ANALYSE DE L'APPEL : infobay_espagnol_02   (stereo, 360 s)
+==================================================================
+ Dynamique reconnue   : Échange équilibré  (confiance 68 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  76.0 %
+   Silence            :  24.0 %   (86.3 s)
+   Agent              :  61.7 % de l'appel
+   Client             :  14.6 % de l'appel
+   Part de l'agent    :  80.8 % du temps de parole
+   Chevauchements     :   0.3 %   (1 interruptions)
+ SILENCES
+   Durée moyenne      : 1.09 s
+   Plus long silence  : 3.89 s
+   Silences > 3 s     : 3
+ DYNAMIQUE
+   Tours de parole    : 52  (8.7 / min)
+   Tour moyen agent   : 4.1 s   | client : 1.6 s
+   Pente énergie client : +0.97 dB/min (fin - début : +3.3 dB)
+------------------------------------------------------------------
+ ALERTES
+   ! 3 silence(s) de plus de 3 s (le plus long : 3.9 s) : attente ou « dead air »
+   ! L'agent monopolise la parole (81 % du temps de parole)
+==================================================================

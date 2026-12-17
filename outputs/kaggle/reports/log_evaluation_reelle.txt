@@ -1,0 +1,14 @@
+[Évaluation] VAD vs transcriptions horodatées (appels réels Axon)...
+                                 call  n_prises_de_parole  couverture_vad  couverture_baseline  couverture_hasard_vad  silences_longs  silences_confirmes  silences_hasard  parole_detectee_pct  segments_detectes
+                         axon_DE_Sale                  98           1.000                1.000                  0.998               1               1.000            0.950               77.056                153
+              axon_EN_Support-Billing                  81           0.988                0.988                  0.972               3               0.667            0.600               81.329                224
+             axon_EN_customer_support                  74           1.000                1.000                  0.724              28               1.000            0.607               40.622                158
+axon_ES_Billing_or_Account_Issue_Call                 108           1.000                1.000                  0.692              14               1.000            0.586               43.506                166
+                         axon_FR_Sale                  72           1.000                1.000                  1.000               1               1.000            0.850               73.855                130
+              axon_PL_Account-Billing                  46           0.957                1.000                  1.000               0                 NaN              NaN               84.284                165
+             axon_PL_customer_service                 114           1.000                1.000                  0.980               2               1.000            0.575               77.518                126
+                 axon_Portuguese_Sale                  42           1.000                1.000                  0.996               1               1.000            0.850               87.387                103
+      axon_RU_Account_manager_Finance                  82           1.000                1.000                  0.748               1               1.000            0.000               62.237                109
+                  axon_RU_Pharma_Sale                  68           1.000                1.000                  1.000               0                 NaN              NaN               88.192                 56
+  Moyenne : couverture VAD 99.4 %  |  baseline 99.9 %  |  hasard 91.1 %
+  Silences > 3 s détectés : 51  |  vides de parole transcrite : 98.0 %  (mêmes durées placées au hasard : 60.4 %)

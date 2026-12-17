@@ -1,0 +1,42 @@
+{
+ "kpis": {
+  "call": "synth_13_silences",
+  "mode": "stereo",
+  "duration_s": 90.84,
+  "speech_pct": 54.293,
+  "silence_pct": 45.707,
+  "agent_talk_pct": 29.579,
+  "client_talk_pct": 24.714,
+  "agent_share_pct": 54.481,
+  "overlap_pct": 0.0,
+  "n_interruptions": 0,
+  "n_turns": 15,
+  "turns_per_min": 9.908,
+  "agent_mean_turn_s": 3.359,
+  "client_mean_turn_s": 3.207,
+  "total_silence_s": 41.52,
+  "mean_silence_s": 2.906,
+  "max_silence_s": 7.87,
+  "n_long_silences": 5,
+  "agent_energy_db": -24.162,
+  "client_energy_db": -22.053,
+  "agent_energy_slope_db_min": 0.582,
+  "client_energy_slope_db_min": 0.219,
+  "client_energy_delta_db": 0.744
+ },
+ "prediction": {
+  "cluster": 2,
+  "dynamique": "Longs silences / mise en attente",
+  "confiance": 0.904,
+  "probas": {
+   "Agent dominant (monologue)": 0.028,
+   "Tension / escalade client": 0.017,
+   "Longs silences / mise en attente": 0.904,
+   "Échange équilibré": 0.052
+  }
+ },
+ "alertes": [
+  "5 silence(s) de plus de 3 s (le plus long : 7.9 s) : attente ou « dead air »",
+  "Appel peu actif : seulement 54 % de parole"
+ ]
+}

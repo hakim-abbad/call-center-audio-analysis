@@ -1,0 +1,23 @@
+==================================================================
+ ANALYSE DE L'APPEL : synth_mono_01_normal   (mono, 90 s)
+==================================================================
+ Dynamique reconnue   : Échange équilibré  (confiance 84 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  81.6 %
+   Silence            :  18.4 %   (16.6 s)
+   Agent              :  47.4 % de l'appel
+   Client             :  34.2 % de l'appel
+   Part de l'agent    :  58.1 % du temps de parole
+   Chevauchements     :   0.0 %   (0 interruptions)
+ SILENCES
+   Durée moyenne      : 0.79 s
+   Plus long silence  : 1.27 s
+   Silences > 3 s     : 0
+ DYNAMIQUE
+   Tours de parole    : 20  (13.3 / min)
+   Tour moyen agent   : 4.3 s   | client : 3.1 s
+   Pente énergie client : +0.14 dB/min (fin - début : +0.2 dB)
+------------------------------------------------------------------
+ ALERTES : aucune
+==================================================================

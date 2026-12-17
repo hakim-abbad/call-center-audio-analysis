@@ -1,0 +1,41 @@
+{
+ "kpis": {
+  "call": "synth_19_monologue_agent",
+  "mode": "stereo",
+  "duration_s": 106.04,
+  "speech_pct": 89.334,
+  "silence_pct": 10.666,
+  "agent_talk_pct": 80.074,
+  "client_talk_pct": 9.261,
+  "agent_share_pct": 89.634,
+  "overlap_pct": 0.0,
+  "n_interruptions": 0,
+  "n_turns": 17,
+  "turns_per_min": 9.619,
+  "agent_mean_turn_s": 9.434,
+  "client_mean_turn_s": 1.228,
+  "total_silence_s": 11.31,
+  "mean_silence_s": 0.654,
+  "max_silence_s": 1.05,
+  "n_long_silences": 0,
+  "agent_energy_db": -24.7,
+  "client_energy_db": -20.996,
+  "agent_energy_slope_db_min": 0.49,
+  "client_energy_slope_db_min": -0.541,
+  "client_energy_delta_db": -0.842
+ },
+ "prediction": {
+  "cluster": 0,
+  "dynamique": "Agent dominant (monologue)",
+  "confiance": 0.881,
+  "probas": {
+   "Agent dominant (monologue)": 0.881,
+   "Tension / escalade client": 0.011,
+   "Longs silences / mise en attente": 0.023,
+   "Échange équilibré": 0.085
+  }
+ },
+ "alertes": [
+  "L'agent monopolise la parole (90 % du temps de parole)"
+ ]
+}

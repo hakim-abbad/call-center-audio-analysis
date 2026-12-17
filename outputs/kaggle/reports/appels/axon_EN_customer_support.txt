@@ -1,0 +1,26 @@
+==================================================================
+ ANALYSE DE L'APPEL : axon_EN_customer_support   (mono, 690 s)
+==================================================================
+ Dynamique reconnue   : Longs silences / mise en attente  (confiance 86 %)
+------------------------------------------------------------------
+ RÉPARTITION DU TEMPS
+   Parole totale      :  40.6 %
+   Silence            :  59.4 %   (409.5 s)
+   Agent              :  26.0 % de l'appel
+   Client             :  14.6 % de l'appel
+   Part de l'agent    :  64.0 % du temps de parole
+   Chevauchements     :   0.0 %   (0 interruptions)
+ SILENCES
+   Durée moyenne      : 2.59 s
+   Plus long silence  : 42.95 s
+   Silences > 3 s     : 28
+ DYNAMIQUE
+   Tours de parole    : 69  (6.0 / min)
+   Tour moyen agent   : 1.5 s   | client : 0.9 s
+   Pente énergie client : +0.10 dB/min (fin - début : -0.5 dB)
+------------------------------------------------------------------
+ ALERTES
+   ! 28 silence(s) de plus de 3 s (le plus long : 43.0 s) : attente ou « dead air »
+   ! Appel peu actif : seulement 41 % de parole
+   ! Indicateur atypique « speech_pct » = 40.6 (z = -2.5 par rapport au corpus)
+==================================================================

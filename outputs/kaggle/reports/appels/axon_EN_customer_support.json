@@ -1,0 +1,42 @@
+{
+ "kpis": {
+  "call": "axon_EN_customer_support",
+  "mode": "mono",
+  "duration_s": 689.62,
+  "speech_pct": 40.622,
+  "silence_pct": 59.378,
+  "agent_talk_pct": 25.984,
+  "client_talk_pct": 14.638,
+  "agent_share_pct": 63.964,
+  "overlap_pct": 0.0,
+  "n_interruptions": 0,
+  "n_turns": 69,
+  "turns_per_min": 6.003,
+  "agent_mean_turn_s": 1.481,
+  "client_mean_turn_s": 0.87,
+  "total_silence_s": 409.48,
+  "mean_silence_s": 2.589,
+  "max_silence_s": 42.95,
+  "n_long_silences": 28,
+  "agent_energy_db": -24.414,
+  "client_energy_db": -28.983,
+  "agent_energy_slope_db_min": 0.008,
+  "client_energy_slope_db_min": 0.096,
+  "client_energy_delta_db": -0.451
+ },
+ "prediction": {
+  "cluster": 1,
+  "dynamique": "Longs silences / mise en attente",
+  "confiance": 0.859,
+  "probas": {
+   "Échange équilibré": 0.061,
+   "Longs silences / mise en attente": 0.859,
+   "Échange rapide, client très présent": 0.081
+  }
+ },
+ "alertes": [
+  "28 silence(s) de plus de 3 s (le plus long : 43.0 s) : attente ou « dead air »",
+  "Appel peu actif : seulement 41 % de parole",
+  "Indicateur atypique « speech_pct » = 40.6 (z = -2.5 par rapport au corpus)"
+ ]
+}

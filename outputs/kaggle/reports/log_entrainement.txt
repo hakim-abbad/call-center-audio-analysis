@@ -1,0 +1,34 @@
+[Étapes 1-2] Prétraitement + extraction sur 25 appels  (sorties : /sessions/rcw-01tjnhlrvgas4m9vhsmmax2p/mnt/vision artificielle/outputs/kaggle)
+    1/25  axon_DE_Sale.wav                         mono        cache
+    2/25  axon_EN_Support-Billing.wav              mono        cache
+    3/25  axon_EN_customer_support.wav             mono        cache
+    4/25  axon_ES_Billing_or_Account_Issue_Call.wav mono        cache
+    5/25  axon_FR_Sale.wav                         mono        cache
+    6/25  axon_PL_Account-Billing.wav              mono        cache
+    7/25  axon_PL_customer_service.wav             mono        cache
+    8/25  axon_Portuguese_Sale.wav                 mono        cache
+    9/25  axon_RU_Account_manager_Finance.wav      mono        cache
+   10/25  axon_RU_Pharma_Sale.wav                  mono        cache
+   11/25  infobay_english_01.wav                   stereo      cache
+   12/25  infobay_english_02.wav                   stereo      cache
+   13/25  infobay_english_03.wav                   stereo      cache
+   14/25  infobay_espagnol_01.wav                  stereo      cache
+   15/25  infobay_espagnol_02.wav                  stereo      cache
+   16/25  infobay_espagnol_03.wav                  stereo      cache
+   17/25  infobay_francais_01.wav                  stereo      cache
+   18/25  infobay_francais_02.wav                  stereo      cache
+   19/25  infobay_francais_03.wav                  stereo      cache
+   20/25  infobay_hindi_01.wav                     stereo      cache
+   21/25  infobay_hindi_02.wav                     stereo      cache
+   22/25  infobay_hindi_03.wav                     stereo      cache
+   23/25  infobay_russe_01.wav                     stereo      cache
+   24/25  infobay_russe_02.wav                     stereo      cache
+   25/25  infobay_russe_03.wav                     stereo      cache
+  -> 25 appels traités en 0.4 s
+[Étape 3] Agrégation statistique + modélisation des dynamiques...
+  silhouette par k : {2: 0.232, 3: 0.249, 4: 0.209, 5: 0.246}  ->  k retenu = 3
+dynamique
+Longs silences / mise en attente        4
+Échange rapide, client très présent     5
+Échange équilibré                      16
+  Fichiers : /sessions/rcw-01tjnhlrvgas4m9vhsmmax2p/mnt/vision artificielle/outputs/kaggle/reports/kpi_corpus.csv, /sessions/rcw-01tjnhlrvgas4m9vhsmmax2p/mnt/vision artificielle/outputs/kaggle/models/dynamics_model.joblib

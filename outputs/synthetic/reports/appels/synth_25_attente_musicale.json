@@ -1,0 +1,41 @@
+{
+ "kpis": {
+  "call": "synth_25_attente_musicale",
+  "mode": "stereo",
+  "duration_s": 76.43,
+  "speech_pct": 56.562,
+  "silence_pct": 43.438,
+  "agent_talk_pct": 30.08,
+  "client_talk_pct": 26.482,
+  "agent_share_pct": 53.181,
+  "overlap_pct": 0.0,
+  "n_interruptions": 0,
+  "n_turns": 13,
+  "turns_per_min": 10.205,
+  "agent_mean_turn_s": 3.284,
+  "client_mean_turn_s": 3.373,
+  "total_silence_s": 33.2,
+  "mean_silence_s": 2.686,
+  "max_silence_s": 11.63,
+  "n_long_silences": 2,
+  "agent_energy_db": -24.08,
+  "client_energy_db": -19.953,
+  "agent_energy_slope_db_min": 2.108,
+  "client_energy_slope_db_min": 2.803,
+  "client_energy_delta_db": 2.919
+ },
+ "prediction": {
+  "cluster": 2,
+  "dynamique": "Longs silences / mise en attente",
+  "confiance": 0.853,
+  "probas": {
+   "Agent dominant (monologue)": 0.035,
+   "Tension / escalade client": 0.032,
+   "Longs silences / mise en attente": 0.853,
+   "Échange équilibré": 0.08
+  }
+ },
+ "alertes": [
+  "2 silence(s) de plus de 3 s (le plus long : 11.6 s) : attente ou « dead air »"
+ ]
+}
